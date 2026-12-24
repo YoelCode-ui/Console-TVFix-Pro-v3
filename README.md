@@ -5,7 +5,7 @@
 > **Nota:** Este repositorio funciona como portal de releases, documentación y hoja de ruta. El código fuente es propietario y no está disponible públicamente.
 > 🌐 **Sitio Web Oficial:** [https://yoelcode-ui.github.io/YoelCode/](https://yoelcode-ui.github.io/YoelCode/)
 
-[![Versión](https://img.shields.io/badge/Versión-v3.3.1-00E5FF?style=flat-square)]()
+[![Versión](https://img.shields.io/badge/Versión-v3.4.0-00E5FF?style=flat-square)]()
 [![Plataforma](https://img.shields.io/badge/Plataforma-Windows%20x64%20%7C%20Android-1A1D27?style=flat-square)]()
 
 <!-- Placeholder para video o imagen de demostración -->
